@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Patil-K-Bhushan/LeetCode-Problems/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/Patil-K-Bhushan/LeetCode-Problems/tree/master/0007-reverse-integer) |
 | [1922-count-good-numbers](https://github.com/Patil-K-Bhushan/LeetCode-Problems/tree/master/1922-count-good-numbers) |
 ## Union-Find
 |  |
