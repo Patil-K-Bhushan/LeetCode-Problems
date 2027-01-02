@@ -1,15 +1,15 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        if (x < 0)
-            return false;
-        int xCopy = x;
-        long long rev = 0;
-        while (x > 0) {
-            int rem = x % 10;
-            rev = rev * 10 + rem;
+        long long CopyNumber = x;
+        long long reverseNumber = 0;
+        
+        while(x > 0){
+            long long LastDigit = x%10;
+            reverseNumber = (reverseNumber * 10) + LastDigit;
             x /= 10;
         }
-        return rev == xCopy;
+        
+        return reverseNumber == CopyNumber ?  true : false;
     }
 };
